@@ -1,0 +1,21 @@
+{
+  "session_endpoint_template": "/api/sessions/{session_id}",
+  "attendance_endpoint_template": "/api/sessions/{session_id}/attendance",
+  "records_path": "data.students",
+  "fields": {
+    "roll_no": "student_roll_number",
+    "name": "full_name",
+    "status": "attendance_status",
+    "marked_at": "checkin_timestamp"
+  },
+  "present_values": ["present", "p", "1", "true", "marked"],
+  "session_fields": {
+    "session_id": "data.session.id",
+    "course_code": "data.session.course_code",
+    "course_name": "data.session.course_name",
+    "section": "data.session.section",
+    "teacher_email": "data.session.faculty_email",
+    "scheduled_at": "data.session.start_time",
+    "room": "data.session.room_number"
+  }
+}

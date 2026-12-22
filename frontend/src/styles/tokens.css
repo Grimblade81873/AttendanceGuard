@@ -1,0 +1,63 @@
+:root {
+  /* Newton School of Technology Portal Palette */
+  --pg-slate: #16191d;
+  --pg-paper: #f6f7f9;
+  --pg-primary: #0673f9;
+  --pg-primary-soft: #61a8ff;
+  --pg-accent: #0e9f8e;
+  --pg-teal: #0e9f8e;
+  --pg-amber: #e8a317;
+  --pg-coral: #e5484d;
+
+  /* Light mode surface & ink tokens */
+  --pg-bg: var(--pg-paper);
+  --pg-surface: #ffffff;
+  --pg-surface-muted: #eef1f5;
+  --pg-surface-elevated: #ffffff;
+  --pg-ink: #16191d;
+  --pg-ink-muted: #4b5563;
+  --pg-ink-subtle: #64748b;
+  --pg-border: #e1e5ea;
+  --pg-border-strong: #c7d0dc;
+
+  /* Accessible semantic tints */
+  --pg-indigo-tint: rgba(6, 115, 249, 0.1);
+  --pg-indigo-ink: #0454b8;
+  --pg-teal-tint: rgba(14, 159, 142, 0.12);
+  --pg-teal-ink: #086b5f;
+  --pg-amber-tint: rgba(232, 163, 23, 0.16);
+  --pg-amber-ink: #784b00;
+  --pg-coral-tint: rgba(229, 72, 77, 0.12);
+  --pg-coral-ink: #a82026;
+
+  /* Typography */
+  --pg-font-heading: "Bricolage Grotesque", system-ui, -apple-system, sans-serif;
+  --pg-font-body: "Figtree", system-ui, -apple-system, sans-serif;
+
+  --pg-shadow-sm: 0 1px 2px rgba(22, 25, 29, 0.06);
+  --pg-shadow-md: 0 12px 30px -10px rgba(22, 25, 29, 0.16);
+}
+
+:root[data-theme="dark"] {
+  --pg-bg: #0e1116;
+  --pg-surface: #16191d;
+  --pg-surface-muted: #1e242c;
+  --pg-surface-elevated: #232a35;
+  --pg-ink: #f6f7f9;
+  --pg-ink-muted: #cbd5e1;
+  --pg-ink-subtle: #94a3b8;
+  --pg-border: #2a323d;
+  --pg-border-strong: #3d4858;
+
+  --pg-indigo-tint: rgba(6, 115, 249, 0.22);
+  --pg-indigo-ink: #7dc0ff;
+  --pg-teal-tint: rgba(14, 159, 142, 0.22);
+  --pg-teal-ink: #5eead4;
+  --pg-amber-tint: rgba(232, 163, 23, 0.2);
+  --pg-amber-ink: #fcd34d;
+  --pg-coral-tint: rgba(229, 72, 77, 0.22);
+  --pg-coral-ink: #fca5a5;
+
+  --pg-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --pg-shadow-md: 0 14px 32px -12px rgba(0, 0, 0, 0.55);
+}
