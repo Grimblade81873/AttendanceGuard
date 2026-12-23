@@ -2,6 +2,9 @@
 
 Classroom attendance verification, CCTV recognition, and Newton Portal connector built for **Newton School of Technology**.
 
+- **Live Web App (Vercel):** https://attendanceguard-gamma.vercel.app
+- **Backend API (Railway):** https://attendanceguard-api-production.up.railway.app (Docs: https://attendanceguard-api-production.up.railway.app/docs)
+
 Students occasionally check in on Kent's facial-recognition kiosk and leave before class begins. **AttendanceGuard** lets a teacher upload a classroom photo, capture a snapshot from room CCTV, or use a live facial recognition camera, detects faces locally using multi-scale **InsightFace / ArcFace** embeddings, highlights any unclear flat-floor seating zones for targeted retake, and lets the teacher make every final decision.
 
 > **Human-in-the-loop guarantee:** AttendanceGuard never marks any student absent automatically.
