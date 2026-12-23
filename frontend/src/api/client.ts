@@ -15,6 +15,7 @@ import type {
 } from "../types/api";
 
 const API_BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined) || "/api/v1";
+const API_ORIGIN = /^https?:\/\//i.test(API_BASE) ? new URL(API_BASE).origin : "";
 const TOKEN_KEY = "attendanceguard_token";
 
 export function getStoredToken(): string | null {
@@ -31,12 +32,15 @@ export function setStoredToken(token: string | null): void {
 }
 
 export function resolveApiUrl(path: string): string {
-  if (path.startsWith("http://") || path.startsWith("https://")) {
-    return path;
-  }
+  const fullPath =
+    path.startsWith("http://") || path.startsWith("https://")
+      ? path
+      : API_ORIGIN && path.startsWith("/api/")
+        ? `${API_ORIGIN}${path}`
+        : path;
   const token = getStoredToken();
-  const sep = path.includes("?") ? "&" : "?";
-  return token ? `${path}${sep}token=${encodeURIComponent(token)}` : path;
+  const sep = fullPath.includes("?") ? "&" : "?";
+  return token ? `${fullPath}${sep}token=${encodeURIComponent(token)}` : fullPath;
 }
 
 async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
